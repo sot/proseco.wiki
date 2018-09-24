@@ -2,4 +2,10 @@
 
 (To be organized nicely later, for now a grab-bag of thoughts)
 
-- ACIS undercover observation(s).  Ensure that 2-fid commanding (including drive currents) is correct.
+- ACIS undercover observation.  Ensure that 2-fid commanding (including drive currents) is correct.
+- Venus (2-fids).  How is this done in Matlab?
+- Dense star fields (10 densest on the sky)
+- Sparse star fields (10 most sparse on the sky)
+
+PLAN : go back through presentations to SSAWG and enter in the validation tests
+that were already done and then do run-for-record.
