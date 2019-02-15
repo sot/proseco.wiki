@@ -13,3 +13,5 @@ For the optional functionality of selecting a catalog for an archival observatio
 -  `$SKA/data/mica/archive/starcheck/starcheck.db3`
 
 These files are needed to perform all tests (they will be skipped if not available).
+
+NOTE: this page supercedes the legacy issue https://github.com/sot/proseco/issues/45.
